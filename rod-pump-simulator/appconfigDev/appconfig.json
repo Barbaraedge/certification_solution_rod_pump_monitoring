@@ -1,0 +1,24 @@
+{
+  "rodPumpSimulator": {
+    "fault": "normal",
+    "strokesPerMin": 9.0,
+    "modbusPort": 5020,
+    "mqttHost": "mqttbbr",
+    "mqttPort": 8883,
+    "isa95": {
+      "enterprise": "acme",
+      "site": "pad01",
+      "area": "well01",
+      "line": "rodpump"
+    },
+    "cardDevice": "dynocard",
+    "reference": {
+      "max_load": 75.0,
+      "min_load": 27.0,
+      "flow": 20.0
+    },
+    "fluidPoundFill": 0.6,
+    "wearMinutes": 5,
+    "debugLevel": "info"
+  }
+}

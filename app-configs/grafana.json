@@ -1,0 +1,1140 @@
+{
+  "grafana": {
+    "defaultDashboards": [
+      {
+        "annotations": {
+          "list": [
+            {
+              "builtIn": 1,
+              "datasource": {
+                "type": "grafana",
+                "uid": "-- Grafana --"
+              },
+              "enable": true,
+              "hide": true,
+              "iconColor": "rgba(0, 211, 255, 1)",
+              "name": "Annotations & Alerts",
+              "type": "dashboard"
+            }
+          ]
+        },
+        "editable": true,
+        "fiscalYearStartMonth": 0,
+        "graphTooltip": 0,
+        "id": 1,
+        "links": [],
+        "liveNow": false,
+        "title": "Acme — Rod Pump Well Monitoring",
+        "uid": "acme-pad01-pumping",
+        "tags": [
+          "oil-gas",
+          "rod-pump",
+          "barbara",
+          "demo"
+        ],
+        "timezone": "browser",
+        "weekStart": "",
+        "schemaVersion": 39,
+        "version": 1,
+        "time": {
+          "from": "now-15m",
+          "to": "now"
+        },
+        "refresh": "5s",
+        "templating": {
+          "list": [
+            {
+              "name": "DS",
+              "label": "InfluxDB",
+              "type": "datasource",
+              "query": "influxdb",
+              "current": {},
+              "hide": 0
+            }
+          ]
+        },
+        "panels": [
+          {
+            "id": 100,
+            "type": "text",
+            "title": "",
+            "transparent": true,
+            "gridPos": {
+              "x": 0,
+              "y": 0,
+              "w": 24,
+              "h": 3
+            },
+            "options": {
+              "mode": "html",
+              "content": "<div style=\"display:flex;align-items:center;justify-content:space-between;height:100%;padding:0 8px;\"><div style=\"display:flex;align-items:center;gap:22px;\"><img src=\"data:image/png;base64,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\" alt=\"Barbara\" style=\"height:30px;\"/><div style=\"width:1px;height:34px;background:#FB3449;\"></div><div><div style=\"font-size:22px;font-weight:600;letter-spacing:0.2px;line-height:1.2;\">Rod Pump Well Monitoring</div><div style=\"font-size:13px;opacity:0.6;margin-top:2px;\">Acme &middot; Pad 01 &middot; Well 01 &middot; fault detection computed at the edge, on the pad&#39;s own node</div></div></div><div style=\"font-size:12px;opacity:0.55;text-align:right;line-height:1.5;\">Live &middot; refresh 5 s<br/>Barbara Edge Platform</div></div>",
+              "code": {
+                "language": "plaintext",
+                "showLineNumbers": false,
+                "showMiniMap": false
+              }
+            }
+          },
+          {
+            "id": 1,
+            "type": "row",
+            "title": "Well status · Pad 01 · Well 01",
+            "collapsed": false,
+            "gridPos": {
+              "x": 0,
+              "y": 3,
+              "w": 24,
+              "h": 1
+            },
+            "panels": []
+          },
+          {
+            "id": 2,
+            "title": "Well status",
+            "type": "stat",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 0,
+              "y": 4,
+              "w": 6,
+              "h": 5
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: -5m)\n  |> filter(fn: (r) => r._measurement == \"status\")\n  |> last()\n  |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")\n  |> keep(columns: [\"_time\", \"code\", \"cause\", \"score\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "mappings": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "0": {
+                        "text": "normal",
+                        "color": "green",
+                        "index": 0
+                      },
+                      "1": {
+                        "text": "anomaly",
+                        "color": "yellow",
+                        "index": 1
+                      },
+                      "2": {
+                        "text": "pump wear",
+                        "color": "orange",
+                        "index": 2
+                      },
+                      "3": {
+                        "text": "fluid pound",
+                        "color": "orange",
+                        "index": 3
+                      },
+                      "4": {
+                        "text": "gas lock",
+                        "color": "red",
+                        "index": 4
+                      },
+                      "5": {
+                        "text": "rod break",
+                        "color": "dark-red",
+                        "index": 5
+                      },
+                      "6": {
+                        "text": "no communication",
+                        "color": "purple",
+                        "index": 6
+                      }
+                    }
+                  }
+                ],
+                "color": {
+                  "mode": "thresholds"
+                },
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    {
+                      "color": "green",
+                      "value": null
+                    },
+                    {
+                      "color": "yellow",
+                      "value": 1
+                    },
+                    {
+                      "color": "orange",
+                      "value": 2
+                    },
+                    {
+                      "color": "red",
+                      "value": 4
+                    },
+                    {
+                      "color": "dark-red",
+                      "value": 5
+                    },
+                    {
+                      "color": "purple",
+                      "value": 6
+                    }
+                  ]
+                }
+              },
+              "overrides": []
+            },
+            "options": {
+              "reduceOptions": {
+                "calcs": [
+                  "lastNotNull"
+                ],
+                "fields": "/^code$/",
+                "values": false
+              },
+              "colorMode": "background",
+              "graphMode": "none",
+              "textMode": "value"
+            },
+            "description": "State diagnosed by the Rod Pump Detector on the Edge Node: normal, anomaly, pump wear, fluid pound, gas lock, rod break or no communication."
+          },
+          {
+            "id": 3,
+            "title": "Cause",
+            "type": "stat",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 6,
+              "y": 4,
+              "w": 10,
+              "h": 5
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: -5m)\n  |> filter(fn: (r) => r._measurement == \"status\")\n  |> last()\n  |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")\n  |> keep(columns: [\"_time\", \"code\", \"cause\", \"score\"])"
+              }
+            ],
+            "options": {
+              "reduceOptions": {
+                "calcs": [
+                  "lastNotNull"
+                ],
+                "fields": "/^cause$/",
+                "values": false
+              },
+              "colorMode": "none",
+              "graphMode": "none",
+              "textMode": "value"
+            },
+            "fieldConfig": {
+              "defaults": {
+                "noValue": "—"
+              },
+              "overrides": []
+            },
+            "description": "Reason given by the detector for the current state, such as the rule threshold that was crossed."
+          },
+          {
+            "id": 4,
+            "title": "Pump fill",
+            "type": "gauge",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 16,
+              "y": 4,
+              "w": 4,
+              "h": 5
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"pumping\" and (r._field == \"pump_fill_pct\"))\n  |> last()\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "unit": "percent",
+                "min": 0,
+                "max": 100,
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    {
+                      "color": "red",
+                      "value": null
+                    },
+                    {
+                      "color": "orange",
+                      "value": 40
+                    },
+                    {
+                      "color": "green",
+                      "value": 70
+                    }
+                  ]
+                }
+              },
+              "overrides": []
+            },
+            "description": "Pump fillage of the last reading. Below 70% the detector reports fluid pound, below 40% with almost no flow, gas lock."
+          },
+          {
+            "id": 5,
+            "title": "Gross flow",
+            "type": "stat",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 20,
+              "y": 4,
+              "w": 4,
+              "h": 5
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"pumping\" and (r._field == \"gross_flow\"))\n  |> last()\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "unit": "m³/d",
+                "decimals": 1
+              },
+              "overrides": []
+            },
+            "options": {
+              "reduceOptions": {
+                "calcs": [
+                  "lastNotNull"
+                ],
+                "fields": "",
+                "values": false
+              },
+              "graphMode": "none"
+            },
+            "description": "Gross fluid flow of the well in m³/day. A drop with a normal fill points to pump wear."
+          },
+          {
+            "id": 6,
+            "title": "Status history",
+            "type": "state-timeline",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 0,
+              "y": 9,
+              "w": 24,
+              "h": 4
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"status\" and (r._field == \"code\"))\n  |> aggregateWindow(every: v.windowPeriod, fn: last, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "mappings": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "0": {
+                        "text": "normal",
+                        "color": "green",
+                        "index": 0
+                      },
+                      "1": {
+                        "text": "anomaly",
+                        "color": "yellow",
+                        "index": 1
+                      },
+                      "2": {
+                        "text": "pump wear",
+                        "color": "orange",
+                        "index": 2
+                      },
+                      "3": {
+                        "text": "fluid pound",
+                        "color": "orange",
+                        "index": 3
+                      },
+                      "4": {
+                        "text": "gas lock",
+                        "color": "red",
+                        "index": 4
+                      },
+                      "5": {
+                        "text": "rod break",
+                        "color": "dark-red",
+                        "index": 5
+                      },
+                      "6": {
+                        "text": "no communication",
+                        "color": "purple",
+                        "index": 6
+                      }
+                    }
+                  }
+                ],
+                "color": {
+                  "mode": "thresholds"
+                },
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    {
+                      "color": "green",
+                      "value": null
+                    },
+                    {
+                      "color": "yellow",
+                      "value": 1
+                    },
+                    {
+                      "color": "orange",
+                      "value": 2
+                    },
+                    {
+                      "color": "red",
+                      "value": 4
+                    },
+                    {
+                      "color": "dark-red",
+                      "value": 5
+                    },
+                    {
+                      "color": "purple",
+                      "value": 6
+                    }
+                  ]
+                }
+              },
+              "overrides": []
+            },
+            "options": {
+              "showValue": "never",
+              "mergeValues": true,
+              "legend": {
+                "showLegend": false
+              }
+            },
+            "description": "History of the diagnosed states. Each color is one state; hover to read it."
+          },
+          {
+            "id": 7,
+            "type": "row",
+            "title": "Dynamometer card & pumping · Well 01",
+            "collapsed": false,
+            "gridPos": {
+              "x": 0,
+              "y": 13,
+              "w": 24,
+              "h": 1
+            },
+            "panels": []
+          },
+          {
+            "id": 8,
+            "title": "Dynamometer card — last stroke",
+            "type": "xychart",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 0,
+              "y": 14,
+              "w": 10,
+              "h": 14
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: -1m)\n  |> filter(fn: (r) => r._measurement == \"dynocard\" and (r._field == \"position_m\" or r._field == \"load_kN\"))\n  |> last()\n  |> pivot(rowKey: [\"subDevice\"], columnKey: [\"_field\"], valueColumn: \"_value\")\n  |> group()\n  |> sort(columns: [\"subDevice\"])\n  |> keep(columns: [\"position_m\", \"load_kN\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "unit": "kN",
+                "custom": {
+                  "show": "points",
+                  "pointSize": {
+                    "fixed": 4
+                  }
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "position_m"
+                  },
+                  "properties": [
+                    {
+                      "id": "unit",
+                      "value": "lengthm"
+                    },
+                    {
+                      "id": "displayName",
+                      "value": "Position"
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "load_kN"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Load"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "red"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "options": {
+              "mapping": "auto",
+              "series": [
+                {}
+              ],
+              "legend": {
+                "showLegend": false,
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "single",
+                "sort": "none"
+              }
+            },
+            "description": "Surface dynamometer card of the last stroke: rod position (m) on X, load (kN) on Y. A healthy pump draws a card close to a rectangle.",
+            "transformations": [
+              {
+                "id": "organize",
+                "options": {
+                  "excludeByName": {},
+                  "includeByName": {},
+                  "renameByName": {},
+                  "indexByName": {
+                    "position_m": 0,
+                    "load_kN": 1
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "title": "Rod loads",
+            "type": "timeseries",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 10,
+              "y": 14,
+              "w": 7,
+              "h": 7
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"pumping\" and (r._field == \"max_load\" or r._field == \"min_load\"))\n  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "unit": "kN",
+                "custom": {
+                  "lineWidth": 2,
+                  "fillOpacity": 0,
+                  "showPoints": "never",
+                  "lineInterpolation": "smooth",
+                  "axisBorderShow": false
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "max_load"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Max load"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#338ced"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "min_load"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Min load"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#e76624"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "description": "Peak and minimum rod load per stroke. A collapse of the peak load means a rod break.",
+            "options": {
+              "legend": {
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            }
+          },
+          {
+            "id": 10,
+            "title": "Flow and pump fill",
+            "type": "timeseries",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 17,
+              "y": 14,
+              "w": 7,
+              "h": 7
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"pumping\" and (r._field == \"gross_flow\" or r._field == \"pump_fill_pct\"))\n  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "custom": {
+                  "lineWidth": 2,
+                  "fillOpacity": 0,
+                  "showPoints": "never",
+                  "lineInterpolation": "smooth",
+                  "axisBorderShow": false
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "pump_fill_pct"
+                  },
+                  "properties": [
+                    {
+                      "id": "unit",
+                      "value": "percent"
+                    },
+                    {
+                      "id": "custom.axisPlacement",
+                      "value": "right"
+                    },
+                    {
+                      "id": "displayName",
+                      "value": "Pump fill"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#e76624"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "gross_flow"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Gross flow"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "suffix: m³/d"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#338ced"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "description": "Gross flow (left axis) and pump fill (right axis).",
+            "options": {
+              "legend": {
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            }
+          },
+          {
+            "id": 11,
+            "title": "Motor: current, torque and power",
+            "type": "timeseries",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 10,
+              "y": 21,
+              "w": 7,
+              "h": 7
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"pumping\" and (r._field == \"motor_current\" or r._field == \"gearbox_torque\" or r._field == \"power_kw\"))\n  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "description": "Motor current, gearbox torque and electrical power of the pumping unit.",
+            "fieldConfig": {
+              "defaults": {
+                "custom": {
+                  "lineWidth": 2,
+                  "fillOpacity": 0,
+                  "showPoints": "never",
+                  "lineInterpolation": "smooth",
+                  "axisBorderShow": false
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "motor_current"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Motor current"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "amp"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#338ced"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "gearbox_torque"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Gearbox torque"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "suffix: kN·m"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#e76624"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "power_kw"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Power"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "kwatt"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#00a888"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "options": {
+              "legend": {
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            }
+          },
+          {
+            "id": 12,
+            "title": "Wellhead: pressures and temperature",
+            "type": "timeseries",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 17,
+              "y": 21,
+              "w": 7,
+              "h": 7
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"pumping\" and (r._field == \"tubing_pressure\" or r._field == \"casing_pressure\" or r._field == \"wellhead_temp\"))\n  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_field\", \"_value\"])"
+              }
+            ],
+            "description": "Tubing and casing pressure, and wellhead temperature.",
+            "fieldConfig": {
+              "defaults": {
+                "custom": {
+                  "lineWidth": 2,
+                  "fillOpacity": 0,
+                  "showPoints": "never",
+                  "lineInterpolation": "smooth",
+                  "axisBorderShow": false
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "tubing_pressure"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Tubing pressure"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "pressurebar"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#338ced"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "casing_pressure"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Casing pressure"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "pressurebar"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#e76624"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "matcher": {
+                    "id": "byName",
+                    "options": "wellhead_temp"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "Wellhead temperature"
+                    },
+                    {
+                      "id": "unit",
+                      "value": "celsius"
+                    },
+                    {
+                      "id": "color",
+                      "value": {
+                        "mode": "fixed",
+                        "fixedColor": "#00a888"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            "options": {
+              "legend": {
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            }
+          },
+          {
+            "id": 13,
+            "type": "row",
+            "title": "Communications · Pad 01",
+            "collapsed": false,
+            "gridPos": {
+              "x": 0,
+              "y": 28,
+              "w": 24,
+              "h": 1
+            },
+            "panels": []
+          },
+          {
+            "id": 14,
+            "title": "Packet loss",
+            "type": "timeseries",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 0,
+              "y": 29,
+              "w": 12,
+              "h": 6
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"ping\" and r._field == \"packet_loss_percent\")\n  |> aggregateWindow(every: v.windowPeriod, fn: max, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_value\", \"device\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "unit": "percent",
+                "min": 0,
+                "max": 100,
+                "custom": {
+                  "lineWidth": 2,
+                  "fillOpacity": 0,
+                  "showPoints": "never",
+                  "lineInterpolation": "smooth",
+                  "axisBorderShow": false
+                },
+                "color": {
+                  "mode": "palette-classic"
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byRegexp",
+                    "options": ".*"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "${__field.labels.device}"
+                    }
+                  ]
+                }
+              ]
+            },
+            "description": "Packet loss to the pump controller, the pad gateway and the internet, measured by Ping on the Edge Node.",
+            "options": {
+              "legend": {
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            }
+          },
+          {
+            "id": 15,
+            "title": "Average latency",
+            "type": "timeseries",
+            "datasource": {
+              "type": "influxdb",
+              "uid": "${DS}"
+            },
+            "gridPos": {
+              "x": 12,
+              "y": 29,
+              "w": 12,
+              "h": 6
+            },
+            "targets": [
+              {
+                "refId": "A",
+                "datasource": {
+                  "type": "influxdb",
+                  "uid": "${DS}"
+                },
+                "query": "from(bucket: \"pad01\")\n  |> range(start: v.timeRangeStart, stop: v.timeRangeStop)\n  |> filter(fn: (r) => r._measurement == \"ping\" and r._field == \"avg_time\")\n  |> aggregateWindow(every: v.windowPeriod, fn: mean, createEmpty: false)\n  |> keep(columns: [\"_time\", \"_value\", \"device\"])"
+              }
+            ],
+            "fieldConfig": {
+              "defaults": {
+                "unit": "ms",
+                "custom": {
+                  "lineWidth": 2,
+                  "fillOpacity": 0,
+                  "showPoints": "never",
+                  "lineInterpolation": "smooth",
+                  "axisBorderShow": false
+                },
+                "color": {
+                  "mode": "palette-classic"
+                }
+              },
+              "overrides": [
+                {
+                  "matcher": {
+                    "id": "byRegexp",
+                    "options": ".*"
+                  },
+                  "properties": [
+                    {
+                      "id": "displayName",
+                      "value": "${__field.labels.device}"
+                    }
+                  ]
+                }
+              ]
+            },
+            "description": "Average round-trip time to each host measured by Ping.",
+            "options": {
+              "legend": {
+                "displayMode": "list",
+                "placement": "bottom"
+              },
+              "tooltip": {
+                "mode": "multi"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

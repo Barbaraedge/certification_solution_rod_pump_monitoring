@@ -1,0 +1,12 @@
+services:
+  rod_pump_simulator:
+    build: ./imageSource
+    restart: unless-stopped
+    networks:
+      barbaraServices:
+        aliases:
+          - rod_pump_simulator
+
+networks:
+  barbaraServices:
+    external: true

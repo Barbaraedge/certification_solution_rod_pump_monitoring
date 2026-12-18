@@ -1,0 +1,104 @@
+{
+  "ingestorMqttInfluxdb": {
+    "system": {
+      "debugLevel": "info",
+      "bucketAutoCreate": true,
+      "bucketAutoCreateRetention": "30d",
+      "checkType": false,
+      "forceType": false,
+      "isa95": true
+    },
+    "inputs": [
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "telemetry",
+        "measurementInflux": "pumping",
+        "deviceNameInflux": "well01",
+        "deviceTags": [],
+        "dataFields": [
+          "strokes_per_min",
+          "max_load",
+          "min_load",
+          "pump_fill_pct",
+          "motor_current",
+          "gearbox_torque",
+          "vfd_frequency",
+          "tubing_pressure",
+          "casing_pressure",
+          "wellhead_temp",
+          "gross_flow",
+          "water_cut_pct",
+          "power_kw"
+        ]
+      },
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "dynocard",
+        "measurementInflux": "dynocard",
+        "deviceNameInflux": "well01",
+        "subDeviceDisplayNames": [
+          "all"
+        ],
+        "deviceTags": []
+      },
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "status",
+        "measurementInflux": "status",
+        "deviceNameInflux": "well01",
+        "deviceTags": []
+      },
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "alarm",
+        "measurementInflux": "alarm",
+        "deviceNameInflux": "well01",
+        "deviceTags": []
+      },
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "vfd_well01",
+        "measurementInflux": "ping",
+        "deviceTags": [],
+        "dataFields": [
+          "packet_loss_percent",
+          "avg_time",
+          "min_time",
+          "max_time"
+        ]
+      },
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "pad_gateway",
+        "measurementInflux": "ping",
+        "deviceTags": [],
+        "dataFields": [
+          "packet_loss_percent",
+          "avg_time",
+          "min_time",
+          "max_time"
+        ]
+      },
+      {
+        "bucketInflux": "pad01",
+        "type": "read",
+        "deviceDisplayName": "internet",
+        "measurementInflux": "ping",
+        "deviceTags": [],
+        "dataFields": [
+          "packet_loss_percent",
+          "avg_time",
+          "min_time",
+          "max_time"
+        ]
+      }
+    ],
+    "skipped": []
+  }
+}

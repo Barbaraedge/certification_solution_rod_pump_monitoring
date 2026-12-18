@@ -1,0 +1,7 @@
+services:
+  rod_pump_detector:
+    build: ./imageSource
+    env_file:
+      - barbarasecrets.env
+    volumes:
+      - ./appconfigDev:/appconfig

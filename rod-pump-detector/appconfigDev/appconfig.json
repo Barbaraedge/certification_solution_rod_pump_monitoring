@@ -1,0 +1,41 @@
+{
+  "rodPumpDetector": {
+    "mqttHost": "mqttbbr",
+    "mqttPort": 8883,
+    "telemetryTopic": "acme/pad01/well01/rodpump/telemetry",
+    "isa95": {
+      "enterprise": "acme",
+      "site": "pad01",
+      "area": "well01",
+      "line": "rodpump"
+    },
+    "statusDevice": "status",
+    "alarmDevice": "alarm",
+    "reference": {
+      "max_load": 75.0,
+      "flow": 20.0
+    },
+    "rules": {
+      "rodBreakLoadFactor": 0.6,
+      "gasLockFillPct": 40,
+      "gasLockFlowFactor": 0.25,
+      "fluidPoundFillPct": 70,
+      "pumpWearFlowDrop": 0.15,
+      "pumpWearMinFillPct": 80
+    },
+    "statistics": {
+      "variables": [
+        "motor_current",
+        "max_load",
+        "gross_flow",
+        "tubing_pressure"
+      ],
+      "alpha": 0.05,
+      "zMax": 4.0,
+      "warmupSamples": 30
+    },
+    "persistence": 2,
+    "noDataTimeoutS": 15,
+    "debugLevel": "info"
+  }
+}

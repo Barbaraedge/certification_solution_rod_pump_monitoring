@@ -1,0 +1,30 @@
+{
+  "ping": {
+    "debugLevel": "info",
+    "refresh": 10,
+    "packets": 5,
+    "ips": [
+      {
+        "deviceDisplayName": "vfd_well01",
+        "ip": "rod_pump_simulator",
+        "alarmEnabled": false,
+        "alarmName": "No communication with VFD",
+        "retries": 3
+      },
+      {
+        "deviceDisplayName": "pad_gateway",
+        "ip": "REPLACE_WITH_NODE_GATEWAY_IP",
+        "alarmEnabled": false,
+        "alarmName": "No communication with gateway",
+        "retries": 3
+      },
+      {
+        "deviceDisplayName": "internet",
+        "ip": "8.8.8.8",
+        "alarmEnabled": false,
+        "alarmName": "No internet access",
+        "retries": 3
+      }
+    ]
+  }
+}

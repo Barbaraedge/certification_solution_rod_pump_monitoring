@@ -1,0 +1,9 @@
+services:
+  rod_pump_simulator:
+    build: ./imageSource
+    env_file:
+      - barbarasecrets.env
+    volumes:
+      - ./appconfigDev:/appconfig
+    ports:
+      - "5020:5020"

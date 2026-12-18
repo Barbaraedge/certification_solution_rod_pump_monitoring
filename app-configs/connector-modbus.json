@@ -1,0 +1,195 @@
+{
+  "connectorModbus": {
+    "system": {
+      "debugLevel": "info",
+      "persist": true,
+      "maxPersistedMessages": 100000,
+      "maxSentPersistedMessages": 100,
+      "enableAlarms": false,
+      "resetOnFailure": false,
+      "resetOnFailureAttemps": 3,
+      "rwGapTimeMs": 100,
+      "blockRead": false,
+      "isa95": true,
+      "enterprise": "acme",
+      "site": "pad01"
+    },
+    "inputs": [
+      {
+        "connection": {
+          "type": "tcp",
+          "server": "rod_pump_simulator",
+          "port": 5020,
+          "timeoutMs": 500,
+          "refreshMs": 2000
+        },
+        "devices": [
+          {
+            "slaveId": 1,
+            "deviceDisplayName": "telemetry",
+            "area": "well01",
+            "line": "rodpump",
+            "mapping": [
+              {
+                "displayName": "strokes_per_min",
+                "address": 0,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "max_load",
+                "address": 2,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "min_load",
+                "address": 4,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "pump_fill_pct",
+                "address": 6,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "motor_current",
+                "address": 8,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "gearbox_torque",
+                "address": 10,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "vfd_frequency",
+                "address": 12,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "tubing_pressure",
+                "address": 14,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "casing_pressure",
+                "address": 16,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "wellhead_temp",
+                "address": 18,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "gross_flow",
+                "address": 20,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "water_cut_pct",
+                "address": 22,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              },
+              {
+                "displayName": "power_kw",
+                "address": 24,
+                "access": "RO",
+                "bitQuantity": 32,
+                "dataType": "float",
+                "registerType": "holding",
+                "bigEndian": true,
+                "ieee754": true,
+                "correctionFactor": 1,
+                "alarmEnabled": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
